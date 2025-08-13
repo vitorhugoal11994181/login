@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acesso Restrito</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1 class="title">Acesso Restrito</h1>
+
+  <div class="box-login">
+    <div class="input-group">
+      <input type="e-mail" id="usuario" placeholder="Código de Acesso/Email/CPF" required>
+    </div>
+
+    <div class="input-group">
+      <input type="password" id="senha" placeholder="Senha" required>
+    </div>
+
+    <button id="loginBtn">Entrar agora!</button>
+    <p id="mensagem"></p>
+
+    <p>Esqueceu a senha? <a href="#">Esqueci minha senha</a></p>
+    <p>Não tem um acesso? Entre em contato com seu administrador.</p>
+  </div>
+
+  <!-- Tela de carregamento -->
+  <div id="loading">
+    <div class="loader"></div>
+    <p>Verificando dados...</p>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
